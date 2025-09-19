@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Caculator_Mccarty_Logan", "Caculator_Mccarty_Logan\Caculator_Mccarty_Logan.csproj", "{2269CD9F-EDD9-4746-8493-1FB5F5B5FEFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2269CD9F-EDD9-4746-8493-1FB5F5B5FEFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2269CD9F-EDD9-4746-8493-1FB5F5B5FEFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2269CD9F-EDD9-4746-8493-1FB5F5B5FEFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2269CD9F-EDD9-4746-8493-1FB5F5B5FEFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F14E69AC-421A-4356-A9ED-4EB64BE62254}
+	EndGlobalSection
+EndGlobal

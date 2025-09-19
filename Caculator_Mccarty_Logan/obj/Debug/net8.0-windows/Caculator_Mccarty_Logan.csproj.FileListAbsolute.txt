@@ -1,0 +1,17 @@
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.Form1.resources
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.csproj.GenerateResource.cache
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.AssemblyInfoInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.AssemblyInfo.cs
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.csproj.CoreCompileInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\bin\Debug\net8.0-windows\Caculator_Mccarty_Logan.exe
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\bin\Debug\net8.0-windows\Caculator_Mccarty_Logan.deps.json
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\bin\Debug\net8.0-windows\Caculator_Mccarty_Logan.runtimeconfig.json
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\bin\Debug\net8.0-windows\Caculator_Mccarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\bin\Debug\net8.0-windows\Caculator_Mccarty_Logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\refint\Caculator_Mccarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.genruntimeconfig.cache
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\ref\Caculator_Mccarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Caculator_Mccarty_Logan\Caculator_Mccarty_Logan\obj\Debug\net8.0-windows\Caculator_Mccarty_Logan.Properties.Resources.resources
